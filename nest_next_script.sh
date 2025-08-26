@@ -2,6 +2,7 @@
 
 # ------------------------------------------
 # Full-Stack Project Creator: NestJS + Next.js
+# Avoids nested git repositories
 # ------------------------------------------
 
 # Check if project name is given
@@ -13,7 +14,7 @@ fi
 
 PROJECT_NAME=$1
 
-# Move one directory up (outside the script folder)
+# Move one directory up (so project isn't inside the script folder)
 cd .. || exit
 
 # Create project root directory
@@ -22,11 +23,11 @@ cd "$PROJECT_NAME" || exit
 
 # --- NestJS Backend ---
 echo "🚀 Creating NestJS backend..."
-npx @nestjs/cli new backend-nest --package-manager npm
+npx @nestjs/cli new backend-nest --package-manager npm --skip-git
 
 # --- Next.js Frontend ---
 echo "🌐 Creating Next.js frontend..."
-npx create-next-app@latest frontend-nest --yes --typescript --eslint --tailwind --app --src-dir --import-alias "@/*"
+npx create-next-app@latest frontend-next --yes --typescript --eslint --tailwind --app --src-dir --import-alias "@/*" --no-git
 
 # --- Done ---
 echo "✅ Project setup completed!"
