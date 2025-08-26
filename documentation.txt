@@ -1,0 +1,85 @@
+📄 Documentation: Full-Stack Project Creation Script
+Overview
+
+This script automates the creation of a full-stack project structure consisting of:
+
+A NestJS backend inside a folder named backend-nest.
+
+A Next.js frontend inside a folder named frontend-nest.
+
+By running the script with a project name, both applications are set up inside that project folder.
+
+Features
+
+Accepts a project name as input.
+
+Creates a new directory with the given project name.
+
+Generates a NestJS project for the backend.
+
+Generates a Next.js project for the frontend.
+
+Configures Next.js with TypeScript, ESLint, Tailwind CSS, App Router, and alias support (@/*).
+
+Provides a ready-to-use folder structure for full-stack development.
+
+Project Structure
+
+After running the script, the folder structure looks like this:
+
+<project-name>/
+ ├── backend-nest/   → NestJS backend application
+ └── frontend-nest/  → Next.js frontend application
+
+Prerequisites
+
+Before using this script, make sure the following tools are installed on your system:
+
+Node.js (v18 or newer recommended)
+
+npm (comes with Node.js)
+
+npx (comes with npm)
+
+NestJS CLI (install globally with npm install -g @nestjs/cli)
+
+Usage Instructions
+
+Save the script in a file (for example create-fullstack.sh).
+
+Make the script executable by running:
+
+chmod +x create-fullstack.sh
+
+
+Run the script with your desired project name:
+
+./create-fullstack.sh my-app
+
+
+This will create a folder called my-app containing two subfolders:
+
+backend-nest → NestJS backend project
+
+frontend-nest → Next.js frontend project
+
+Example Run
+
+If you run:
+
+./create-fullstack.sh shop-app
+
+
+The result will be:
+
+shop-app/
+ ├── backend-nest/   (NestJS project)
+ └── frontend-nest/  (Next.js project)
+
+Benefits
+
+Saves time by automating setup.
+
+Ensures consistent folder structure.
+
+Provides a ready-to-use development environment.
